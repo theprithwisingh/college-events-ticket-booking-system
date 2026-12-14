@@ -2,7 +2,7 @@
 
 **Replaces Google Forms, fake UPI screenshots and manual Excel attendance sheets with one flow: book, pay, get a pass, scan at the gate, export attendance.**
 
-<!-- 🔗 **Live demo:** [Vercel link] -->
+🔗 **Live demo (demo mode, sample data):** https://campuspass-taupe.vercel.app
 <!-- 🎥 **2-minute walkthrough:** [Loom link] -->
 
 > **Project status:** the full product runs as a clickable **demo mode** with sample data, so every screen and flow can be tried without an account. The production database (Supabase PostgreSQL with row-level security) is designed and migrated; connecting the screens to it and adding live Razorpay payments is the next milestone. Demo data resets when you refresh.
