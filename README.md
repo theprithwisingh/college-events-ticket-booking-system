@@ -71,6 +71,7 @@ flowchart LR
 - **5 tables:** `profiles` (with role), `events`, `ticket_tiers`, `bookings`, `tickets`
 - **Database rules:** check constraints on prices, capacity and order size; a trigger that keeps each booking inside its tier's limits; a unique Razorpay payment ID to stop double-processing
 - **Row-level security:** students see only their own bookings and tickets, volunteers can check tickets in, only admins can create events and tiers
+- **Payment safety:** students can only create *pending* bookings; the price and 10-minute hold are set by the database, and only the server or an admin can mark a booking as paid
 - **Product docs:** the full [PRD](./docs/PRD.md) and [UI specification](./docs/UI_SPEC.md) explain every decision, including what was deliberately cut from v0.1
 
 ## Quick local setup
